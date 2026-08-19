@@ -1,0 +1,8 @@
+{
+  "validUser": {
+    "username": "testuser@example.com",
+    "password": "Password123!",
+    "originalName": "Original Full Name",
+    "updatedName": "Automated Updated Name"
+  }
+}
